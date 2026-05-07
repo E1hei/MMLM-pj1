@@ -1,0 +1,80 @@
+{
+  "clip_tsne": {
+    "model_type": "clip",
+    "method": "tsne",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.30372026562690735,
+      "std_matching_similarity": 0.04599852114915848,
+      "mean_image_image_similarity": 0.347842812538147,
+      "mean_text_text_similarity": 0.35310378670692444,
+      "mean_cross_modality_similarity": 0.06696290522813797
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/clip_tsne_visualization.png"
+  },
+  "clip_pca": {
+    "model_type": "clip",
+    "method": "pca",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.30372026562690735,
+      "std_matching_similarity": 0.04599852114915848,
+      "mean_image_image_similarity": 0.347842812538147,
+      "mean_text_text_similarity": 0.35310378670692444,
+      "mean_cross_modality_similarity": 0.06696290522813797
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/clip_pca_visualization.png"
+  },
+  "blip_itm_tsne": {
+    "model_type": "blip_itm",
+    "method": "tsne",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.4755859375,
+      "std_matching_similarity": 0.040191650390625,
+      "mean_image_image_similarity": 0.4013671875,
+      "mean_text_text_similarity": 0.43212890625,
+      "mean_cross_modality_similarity": 0.1871337890625
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/blip_itm_tsne_visualization.png"
+  },
+  "blip_itm_pca": {
+    "model_type": "blip_itm",
+    "method": "pca",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.4755859375,
+      "std_matching_similarity": 0.040191650390625,
+      "mean_image_image_similarity": 0.4013671875,
+      "mean_text_text_similarity": 0.43212890625,
+      "mean_cross_modality_similarity": 0.1871337890625
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/blip_itm_pca_visualization.png"
+  },
+  "blip2_itm_tsne": {
+    "model_type": "blip2_itm",
+    "method": "tsne",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.49267578125,
+      "std_matching_similarity": 0.037689208984375,
+      "mean_image_image_similarity": 0.4248046875,
+      "mean_text_text_similarity": 0.58349609375,
+      "mean_cross_modality_similarity": 0.197998046875
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/blip2_itm_tsne_visualization.png"
+  },
+  "blip2_itm_pca": {
+    "model_type": "blip2_itm",
+    "method": "pca",
+    "sample_size": 500,
+    "analysis": {
+      "mean_matching_similarity": 0.49267578125,
+      "std_matching_similarity": 0.037689208984375,
+      "mean_image_image_similarity": 0.4248046875,
+      "mean_text_text_similarity": 0.58349609375,
+      "mean_cross_modality_similarity": 0.197998046875
+    },
+    "output_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/results/blip2_itm_pca_visualization.png"
+  }
+}

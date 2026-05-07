@@ -1,0 +1,26 @@
+{
+  "clip": {
+    "text_to_image_recall@1": 0.3664,
+    "text_to_image_recall@5": 0.6284,
+    "text_to_image_recall@10": 0.7342,
+    "image_to_text_recall@1": 0.3768,
+    "image_to_text_recall@5": 0.646,
+    "image_to_text_recall@10": 0.7498
+  },
+  "blip_itm": {
+    "text_to_image_recall@1": 0.5918,
+    "text_to_image_recall@5": 0.8398,
+    "text_to_image_recall@10": 0.9014,
+    "image_to_text_recall@1": 0.609,
+    "image_to_text_recall@5": 0.8632,
+    "image_to_text_recall@10": 0.9234
+  },
+  "blip2_itm": {
+    "text_to_image_recall@1": 0.5966,
+    "text_to_image_recall@5": 0.8452,
+    "text_to_image_recall@10": 0.9082,
+    "image_to_text_recall@1": 0.5694,
+    "image_to_text_recall@5": 0.8418,
+    "image_to_text_recall@10": 0.9126
+  }
+}

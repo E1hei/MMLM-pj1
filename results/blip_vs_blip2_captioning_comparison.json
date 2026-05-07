@@ -1,0 +1,54 @@
+[
+  {
+    "image_id": 419408,
+    "image_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/datasets/val2017/000000419408.jpg",
+    "ground_truth_captions": [
+      "A man riding a skateboard over a rope.",
+      "A skateboarder is attempting a trick mid air.",
+      "two skateboarders and one is doing a trick ",
+      "A boy is skateboarding on a pole at a park.",
+      "The skateboarder is jumping over the railing in a park."
+    ],
+    "blip_caption": "a man on a skateboard doing a trick on a park bench",
+    "blip2_caption": "a man on a skateboard is doing a trick in a park\n"
+  },
+  {
+    "image_id": 520301,
+    "image_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/datasets/val2017/000000520301.jpg",
+    "ground_truth_captions": [
+      "A brown dog hanging it's head out of a car window.",
+      "A brown dog is looking outside of the car window.",
+      "A brown medium sized dog stares out of a window.",
+      "An open-mouthed, leashed dog has its head outside of an unlocked car door window as a blurry park-like vista rushes by.",
+      "A dog looking out the window of a car."
+    ],
+    "blip_caption": "a dog is looking out the window of a car",
+    "blip2_caption": "a dog is looking out the window of a car\n"
+  },
+  {
+    "image_id": 181796,
+    "image_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/datasets/val2017/000000181796.jpg",
+    "ground_truth_captions": [
+      "A close-up of a plate of food containing meat and beans.",
+      "Plate of food that includes chicken, beans and a pickle.",
+      "Fancy food on a plate on a wooden table.",
+      "A dinner plate with beans, bones, and veggies. ",
+      "A plate on a wooden table topped with lots of food."
+    ],
+    "blip_caption": "a plate of food on a table",
+    "blip2_caption": "a plate of food sitting on a table with a glass of wine\n"
+  },
+  {
+    "image_id": 401446,
+    "image_path": "/inspire/qb-ilm/project/robotsimulation/public/users/wangyifan/1/pj1/project/datasets/val2017/000000401446.jpg",
+    "ground_truth_captions": [
+      "A woman wearing a dress and holding an umbrella.",
+      "The woman in the pink skirt is holding an umbrella. ",
+      "The woman is walking carefully through the leaves.",
+      "A woman in a dress has a handbag and is holding an umbrella.",
+      "A young female in a pink skirt is holding an umbrella."
+    ],
+    "blip_caption": "a woman holding an umbrella while standing in the rain",
+    "blip2_caption": "a woman is standing under an umbrella while holding a purse\n"
+  }
+]

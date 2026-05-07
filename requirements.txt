@@ -1,0 +1,29 @@
+# PJ1 Dependencies
+# Core deep learning
+torch
+torchvision
+
+# Transformers and LAVIS for model loading
+transformers
+salesforce-lavis
+
+# Data handling
+pillow
+numpy
+pandas
+scipy
+
+# Evaluation metrics
+pycocoevalcap
+
+# Visualization
+matplotlib
+seaborn
+
+# Dimensionality reduction
+scikit-learn
+umap-learn
+
+# Utilities
+tqdm
+requests
